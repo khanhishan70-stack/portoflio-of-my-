@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(11, 18, 43, 0.75), rgba(11, 18, 43, 0.75)),
+        url("background.jpg") center/cover no-repeat;
+    color: #ffffff;
+}
+
+.game-container {
+    width: min(100%, 380px);
+    padding: 32px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(16px);
+}
+
+.gametitle {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 2rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #e8f4ff;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form input {
+    width: 100%;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    outline: none;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+form input::placeholder {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+form input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.22);
+    transform: translateY(-1px);
+}
+
+button {
+    width: 100%;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: #071b40;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+button:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+.HELP {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.note {
+    margin-bottom: 10px;
+    color: #cfe6ff;
+    font-size: 0.95rem;
+}
+
+.HELP a {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.HELP a:hover {
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.18);
+    transform: translateY(-1px);
+}
